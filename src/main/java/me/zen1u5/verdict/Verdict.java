@@ -286,10 +286,14 @@ public final class Verdict extends JavaPlugin
         saveCooldowns();
     }
 
-    @EventHandler
-    public void onJoin(PlayerJoinEvent event) {
-        updateRestrictions(event.getPlayer());
+   @EventHandler
+public void onGlide(EntityToggleGlideEvent event) {
+    if (event.getEntity() instanceof Player player
+            && event.isGliding()
+            && holdingVerdict(player)) {
+        event.setCancelled(true);
     }
+}
 
     // PERSISTENT COOLDOWNS
 
