@@ -1,6 +1,6 @@
 
 package me.zen1u5.verdict;
-import org.bukkit.event.player.PlayerToggleGlideEvent;
+import org.bukkit.event.entity.EntityToggleGlideEvent;
 import org.bukkit.*;
 import org.bukkit.entity.*;
 import org.bukkit.event.*;
@@ -275,7 +275,7 @@ public final class Verdict extends JavaPlugin
     }
 
     @EventHandler
-    public void onGlide(PlayerToggleGlideEvent event) {
+    public void onGlide(EntityToggleGlideEvent event)
         if (event.isGliding() && holdingVerdict(event.getPlayer())) {
             event.setCancelled(true);
         }
