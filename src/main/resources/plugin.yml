@@ -1,0 +1,16 @@
+
+name: Verdict
+version: 1.0.0
+main: me.zen1u5.verdict.Verdict
+api-version: '1.21'
+author: Zen1u5
+
+commands:
+  verdict:
+    description: Verdict weapon management
+    usage: /verdict crossbow give <player>
+    permission: verdict.admin
+
+permissions:
+  verdict.admin:
+    default: op
