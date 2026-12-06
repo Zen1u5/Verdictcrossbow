@@ -1,6 +1,6 @@
 
 package me.zen1u5.verdict;
-
+import org.bukkit.event.player.PlayerToggleGlideEvent;
 import org.bukkit.*;
 import org.bukkit.entity.*;
 import org.bukkit.event.*;
